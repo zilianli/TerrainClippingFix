@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>1.0.0</Version><FileVersion>1.0.0.1</FileVersion><InformationalVersion>1.0.0+release.1</InformationalVersion>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Managed Condition="'$(Managed)'==''">$(CSII_MANAGED)</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- BuildBundle.cs is a Unity editor script, not part of the mod. -->
+    <Compile Remove="Shader\**" />
+    <EmbeddedResource Include="Shader\terrainclippingfix.bundle" LogicalName="terrainclippingfix.bundle" />
+    <Reference Include="$(Managed)\Game.dll;$(Managed)\UnityEngine.CoreModule.dll;$(Managed)\UnityEngine.AssetBundleModule.dll;$(Managed)\Unity.RenderPipelines.HighDefinition.Runtime.dll;$(Managed)\Unity.RenderPipelines.Core.Runtime.dll;$(Managed)\Unity.Entities.dll;$(Managed)\Unity.Collections.dll;$(Managed)\Unity.Mathematics.dll;$(Managed)\Colossal.Core.dll;$(Managed)\Colossal.IO.AssetDatabase.dll;$(Managed)\Colossal.Localization.dll;$(Managed)\Unity.InputSystem.dll;$(Managed)\Colossal.Mathematics.dll">
+      <ExternallyResolved>true</ExternallyResolved><Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
+
+
+
