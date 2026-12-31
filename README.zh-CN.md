@@ -1,5 +1,7 @@
 # Terrain Clipping Fix · 地形穿模修复
 
+[Paradox Mods](https://mods.paradoxplaza.com/mods/175619/Windows) · [GitHub Releases](https://github.com/zilianli/TerrainClippingFix/releases/latest)
+
 <img src="media/cover.png" width="350" alt="戴安全帽的小老鼠指向隧道口的穿模区域">
 
 [English](README.md) · **《城市：天际线 II》1.7.0f1 · Windows / Direct3D 11**
@@ -33,4 +35,5 @@
 需要 Direct3D 11、Shader Model 5 和 GPU 实例化。仅在 1.7.0f1 进行过本次测试。游戏更新或其他 MOD 接管地形裁切后，请查看选项页状态和游戏用户数据目录的 `TerrainClippingFix.log`。
 
 测试城市中未察觉明显帧率变化，尚无受控性能基准。反馈问题时，请提供游戏版本、图形接口、相关日志片段和同一视角的开关截图。
+
 

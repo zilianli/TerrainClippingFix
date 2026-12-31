@@ -1,5 +1,7 @@
 # Terrain Clipping Fix · 地形穿模修复
 
+[Paradox Mods](https://mods.paradoxplaza.com/mods/175619/Windows) · [GitHub Releases](https://github.com/zilianli/TerrainClippingFix/releases/latest)
+
 <img src="media/cover.png" width="350" alt="A construction mouse points to a tunnel where a sheet of grass gives way to clear asphalt">
 
 **Cities: Skylines II · v1.0.0 · Windows / Direct3D 11**  
@@ -46,4 +48,5 @@ dotnet build src/TerrainClippingFix.csproj -c Release -p:Managed="D:\SteamLibrar
 ```
 
 To rebuild the bundle, use Unity 2022.3.71f1 with Windows build support. Place RoadClipZFail.shader in Assets and BuildBundle.cs in Assets/Editor. Run BuildBundle.Run with -bundleOut pointing to an output directory, then copy the generated terrainclippingfix asset bundle to src/Shader/terrainclippingfix.bundle before building the DLL.
+
 
